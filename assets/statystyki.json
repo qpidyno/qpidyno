@@ -1,6 +1,6 @@
 {
-  "odczyt": "2026-12-28",
-  "commity": 1341,
+  "odczyt": "2026-12-29",
+  "commity": 1342,
   "repozytoria": 41,
   "jezykiRazem": 30,
   "kodOd": "05.2025",
@@ -17,7 +17,7 @@
     "Shell": 700289,
     "PLpgSQL": 614115,
     "CSS": 318226,
-    "PowerShell": 305235,
+    "PowerShell": 307735,
     "Inno Setup": 53663,
     "Java": 39961,
     "GDScript": 38217,
